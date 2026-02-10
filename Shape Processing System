@@ -1,0 +1,7 @@
+abstract class Shape{ abstract int area(); }
+class Square extends Shape{
+    int area(){ return 4*4; }
+    public static void main(String[] args){
+        System.out.print(new Square().area());
+    }
+}
